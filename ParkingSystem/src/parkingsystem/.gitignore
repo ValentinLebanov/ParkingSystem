@@ -1,0 +1,9 @@
+# Java compiled files
+*.class
+
+# Build folders
+bin/
+target/
+
+# Eclipse temporary files
+.metadata/
